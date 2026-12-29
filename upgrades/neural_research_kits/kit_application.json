@@ -1,0 +1,527 @@
+{
+  "schema": "neural-research-kit-application/v1",
+  "build": "B08_Warrant_Gated_MultiAgent_Swarm_Orchestrator",
+  "build_seed": 329041,
+  "fixture_digest_sha256": "a0fcda2dc1df9d514c37a0e52053721ea772739700d70b6084f599b717ddad00",
+  "fixture_records": 20,
+  "input_stream_sha256": "61dbfd7ca426e00808d1b067ab0069f16f1d464bb4c699b0ff9e0232e37ca42d",
+  "vendor_manifest_sha256": "031c4067075ec7464202c1eb6b6bb892cb20ad9fb7b3abd71b55bb01305d3ad9",
+  "vendor_files_verified": 59,
+  "kit_count": 12,
+  "kits_passed": 12,
+  "kits_failed": 0,
+  "kit_ids": [
+    "K01_Formula_Neural",
+    "K02_Sentence_Network",
+    "K03_Event_Memory",
+    "K04_Neural_Memory_Discovery",
+    "K05_Neural_Memory",
+    "K06_Question_Circuit",
+    "K07_Neural_Action",
+    "K08_Neural_Connection",
+    "K09_Memory_Growth",
+    "K10_Neural_Variable",
+    "K11_Active_Neural",
+    "K12_Ownership_Neural"
+  ],
+  "kits": [
+    {
+      "id": "K01_Formula_Neural",
+      "kit": "Formula-Neural-Research-Kit",
+      "experiment": "Experiment-02",
+      "capability": "Exact integer polynomial compilation to square/linear neural arithmetic",
+      "status": "PASS",
+      "checks_passed": 4,
+      "applied": {
+        "formula": "6*x*y - 3*y*z - 6*z + 8",
+        "inputs": [
+          16,
+          -14,
+          6
+        ],
+        "output": -1120,
+        "expected_exact_integer": -1120,
+        "neurons": 4,
+        "trace": [
+          "xy = (4 \u2212 900) / 4 = -224",
+          "yz = (64 \u2212 400) / 4 = -84"
+        ]
+      }
+    },
+    {
+      "id": "K02_Sentence_Network",
+      "kit": "Sentence-Network-Kit",
+      "experiment": "Experiment-03",
+      "capability": "Sentence parsing, classification and committed transition memory",
+      "status": "PASS",
+      "checks_passed": 7,
+      "applied": {
+        "phrase": "no longer stored in",
+        "expected_label": 2,
+        "classified_label": 2,
+        "encoder_consistent": true,
+        "transition_label": 3,
+        "transition_rank": 1,
+        "committed_equals_reference": true,
+        "dense_equals_reference": true
+      }
+    },
+    {
+      "id": "K03_Event_Memory",
+      "kit": "Event-Memory-Research-Kit",
+      "experiment": "Experiment-05",
+      "capability": "Learned event circuits and reversible/gated event application",
+      "status": "PASS",
+      "checks_passed": 2,
+      "applied": {
+        "verb": "erases",
+        "destination": "atlas",
+        "item": "key",
+        "event": {
+          "verb": "erases",
+          "item": "key",
+          "dest": "atlas",
+          "when": null
+        },
+        "before": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "after": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "oracle_after": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "exact_oracle_parity": true,
+        "disabled_fire_identity": true
+      }
+    },
+    {
+      "id": "K04_Neural_Memory_Discovery",
+      "kit": "Neural-Memory-Discovery-Kit",
+      "experiment": "Experiment-07",
+      "capability": "Compiled memory-question circuit with exact historical scan parity",
+      "status": "PASS",
+      "checks_passed": 3,
+      "applied": {
+        "history": "E.EEL.LL.L",
+        "final_state_code": 13,
+        "joint_circuit_answer": 3,
+        "independent_scan_answer": 3,
+        "parity": true,
+        "selected_questions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "id": "K05_Neural_Memory",
+      "kit": "Neural-Memory-Research-Kit",
+      "experiment": "Neural-Memory",
+      "capability": "Rank-limited recurrent memory with read/write association recall",
+      "status": "PASS",
+      "checks_passed": 4,
+      "applied": {
+        "story": "Key is in pouch. Safe contains pouch.",
+        "focus": "key",
+        "hops": 2,
+        "answer_index": 2,
+        "answer_name": "safe",
+        "names": [
+          "key",
+          "pouch",
+          "safe"
+        ],
+        "reference_story_answer": "crate"
+      }
+    },
+    {
+      "id": "K06_Question_Circuit",
+      "kit": "Question-Circuit-Kit",
+      "experiment": "Experiment-08",
+      "capability": "Question route selection and calibrated reader network evaluation",
+      "status": "PASS",
+      "checks_passed": 5,
+      "applied": {
+        "question": "In Beacon, is the key still listed?",
+        "selected_route": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "expected_route": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "world_index": 5,
+        "network_answer": 0,
+        "reader_answer": 0,
+        "calibration_ok": true
+      }
+    },
+    {
+      "id": "K07_Neural_Action",
+      "kit": "Neural-Action-Kit",
+      "experiment": "Experiment-09",
+      "capability": "Board action parsing, learned action evaluation and teacher parity",
+      "status": "PASS",
+      "checks_passed": 4,
+      "applied": {
+        "taught_lesson": "Delta was absorbed by Cedar.",
+        "taught_replay_exact": true,
+        "board": {
+          "atlas": [
+            0,
+            1,
+            0
+          ],
+          "beacon": [
+            1,
+            1,
+            1
+          ],
+          "cedar": [
+            0,
+            0,
+            0
+          ],
+          "delta": [
+            1,
+            0,
+            1
+          ]
+        },
+        "sentence": "Atlas was toggled by Beacon.",
+        "verb": "toggled",
+        "next_board": {
+          "atlas": [
+            1,
+            0,
+            1
+          ],
+          "beacon": [
+            1,
+            1,
+            1
+          ],
+          "cedar": [
+            0,
+            0,
+            0
+          ],
+          "delta": [
+            1,
+            0,
+            1
+          ]
+        },
+        "teacher_effect_equal": true
+      }
+    },
+    {
+      "id": "K08_Neural_Connection",
+      "kit": "Neural-Connection-Kit",
+      "experiment": "Experiment-10",
+      "capability": "Compiled connection graph evaluation with scene-teacher parity",
+      "status": "PASS",
+      "checks_passed": 8,
+      "applied": {
+        "boards_tested": 8,
+        "all_exact_teacher_parity": true,
+        "witness": {
+          "board": 1585,
+          "predicted": 1648,
+          "expected": 1648
+        },
+        "pairs": [
+          {
+            "board": 1585,
+            "predicted": 1648,
+            "expected": 1648
+          },
+          {
+            "board": 569,
+            "predicted": 1656,
+            "expected": 1656
+          }
+        ]
+      }
+    },
+    {
+      "id": "K09_Memory_Growth",
+      "kit": "Neural-Memory-Growth-Kit",
+      "experiment": "Experiment-11",
+      "capability": "Recurrent memory-growth graph and shared-transfer evaluation",
+      "status": "PASS",
+      "checks_passed": 11,
+      "applied": {
+        "known_final_boards": [
+          2,
+          3,
+          2,
+          3
+        ],
+        "known_finals": [
+          {
+            "board": 2,
+            "state": 0
+          },
+          {
+            "board": 3,
+            "state": 0
+          },
+          {
+            "board": 2,
+            "state": 0
+          },
+          {
+            "board": 3,
+            "state": 0
+          }
+        ],
+        "build_sequence": [
+          312,
+          1072,
+          304,
+          1126
+        ],
+        "build_sequence_outputs": [
+          {
+            "board": 312,
+            "state": 0
+          },
+          {
+            "board": 1072,
+            "state": 0
+          },
+          {
+            "board": 304,
+            "state": 0
+          },
+          {
+            "board": 1126,
+            "state": 0
+          }
+        ],
+        "shared_checks": 6,
+        "shared_witness": [
+          {
+            "state": 0,
+            "board": 312,
+            "main": {
+              "board": 312,
+              "state": 0
+            },
+            "shared": {
+              "board": 312,
+              "side": 0,
+              "state": 0
+            }
+          },
+          {
+            "state": 0,
+            "board": 1072,
+            "main": {
+              "board": 1072,
+              "state": 0
+            },
+            "shared": {
+              "board": 1072,
+              "side": 0,
+              "state": 0
+            }
+          }
+        ],
+        "shared_slot": 9,
+        "recurrent_state_bounds_ok": true,
+        "shared_transfer_runtime_ok": true
+      }
+    },
+    {
+      "id": "K10_Neural_Variable",
+      "kit": "Neural-Variable-Research-Kit",
+      "experiment": "Experiment-13",
+      "capability": "Induced-variable runtime evaluation across six learned graph variants",
+      "status": "PASS",
+      "checks_passed": 8,
+      "applied": {
+        "known_cases_passed": 5,
+        "known_cases": [
+          {
+            "graph": "pair",
+            "inputs": [
+              132,
+              132,
+              32
+            ],
+            "final_board": 48
+          },
+          {
+            "graph": "xor",
+            "inputs": [
+              132,
+              132,
+              32
+            ],
+            "final_board": 32
+          },
+          {
+            "graph": "rare",
+            "inputs": [
+              8,
+              8,
+              2,
+              32
+            ],
+            "final_board": 32
+          },
+          {
+            "graph": "rare",
+            "inputs": [
+              8,
+              8,
+              0,
+              32
+            ],
+            "final_board": 48
+          },
+          {
+            "graph": "original",
+            "inputs": [
+              512,
+              512,
+              0,
+              0,
+              2
+            ],
+            "final_board": 3
+          }
+        ],
+        "chosen_graph": "moved",
+        "build_sequence": [
+          1330,
+          101,
+          306,
+          1330
+        ],
+        "outputs": [
+          {
+            "board": 1330,
+            "state": 0
+          },
+          {
+            "board": 101,
+            "state": 0
+          },
+          {
+            "board": 306,
+            "state": 0
+          },
+          {
+            "board": 1330,
+            "state": 0
+          }
+        ],
+        "state_bounds_ok": true
+      }
+    },
+    {
+      "id": "K11_Active_Neural",
+      "kit": "Active-Neural-Research-Kit",
+      "experiment": "Experiment-12",
+      "capability": "Active experiment selection, bounded audit model compilation and circuit runs",
+      "status": "PASS",
+      "checks_passed": 8,
+      "applied": {
+        "known_atlas_bits": [
+          0,
+          1,
+          1
+        ],
+        "active_study_reason": "passed bounded audit",
+        "active_query_count": 26,
+        "active_model_compiled": true,
+        "active_verified_words": [
+          {
+            "word": "....K",
+            "observed": 0,
+            "predicted": 0
+          },
+          {
+            "word": "MM..K",
+            "observed": 0,
+            "predicted": 0
+          },
+          {
+            "word": ".M..K",
+            "observed": 1,
+            "predicted": 1
+          }
+        ],
+        "saved_graphs_tested": 3
+      }
+    },
+    {
+      "id": "K12_Ownership_Neural",
+      "kit": "Ownership-Neural-Research-Kit",
+      "experiment": "Experiment-14",
+      "capability": "Ownership-language binding, operator analysis and owner inference",
+      "status": "PASS",
+      "checks_passed": 5,
+      "applied": {
+        "claim_sentence": "Ben claims the red book.",
+        "claim_item_index": 2,
+        "claim_inferred_owner": "Ben",
+        "owns_sentence": "Ben owns the red book.",
+        "owns_item_index": 2,
+        "owns_inferred_owner": "Ben",
+        "operator_claim_prefix": [
+          2,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  ]
+}

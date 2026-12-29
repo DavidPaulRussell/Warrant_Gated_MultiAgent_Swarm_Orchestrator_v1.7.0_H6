@@ -1,0 +1,59 @@
+{
+  "$id": "umf8s://B08/boundary.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "description": "Reference wire/contract boundary for this build: 16B routing header (mega) + K01 PRP1(80B)/WNT1(96B)/RCP1(96B), exact Q31/Fraction numerics, disjoint error space.",
+  "properties": {
+    "epoch": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "message_type": {
+      "enum": [
+        "PRP1",
+        "WNT1",
+        "RCP1",
+        "QJOURNAL",
+        "HEADER"
+      ]
+    },
+    "payload_hash": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "seq": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "warrant": {
+      "properties": {
+        "ed25519_sig": {
+          "pattern": "^[0-9a-f]{128}$",
+          "type": "string"
+        },
+        "qg_bits": {
+          "maximum": 255,
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "type": "object"
+    },
+    "wire_sizes": {
+      "const": {
+        "HEADER": 16,
+        "PRP1": 80,
+        "RCP1": 96,
+        "WNT1": 96
+      }
+    }
+  },
+  "required": [
+    "message_type",
+    "seq",
+    "epoch",
+    "payload_hash"
+  ],
+  "title": "B08 boundary contract (Warrant_Gated_MultiAgent_Swarm_Orchestrator)",
+  "type": "object"
+}

@@ -1,0 +1,18 @@
+{
+  "build": "B08",
+  "classification": {
+    "E_AUTH": "missing/forged signature, stale e_mono, backdated epoch, unauthorized write/call",
+    "E_BOUND": "cardinality/cycle/overflow/budget/spectral/banach bound violation",
+    "E_CLOSURE": "unstructured/T14 obstruction or non-convergent closure residual",
+    "E_TYPE": "schema/type mismatch, float in canonical state, illegal stock/flow or graph type"
+  },
+  "disjoint": true,
+  "error_space": [
+    "E_AUTH",
+    "E_TYPE",
+    "E_BOUND",
+    "E_CLOSURE"
+  ],
+  "fail_closed": true,
+  "witness_leakage": "error responses must not include witness/private values (tested where applicable)"
+}

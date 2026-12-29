@@ -1,0 +1,29 @@
+Copyright (C) 2026 RUSSELL PHILIP SMITHSON
+
+Project: B08_Warrant_Gated_MultiAgent_Swarm_Orchestrator
+Release: v1.7.0-neural-kits-hardened (Hardening Revision H6)
+License: GNU General Public License v3.0 (GPL-3.0-only)
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, version 3 of the License.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program in the file LICENSE.  If not, see
+<https://www.gnu.org/licenses/>.
+
+Scope & Immutability Notice:
+- Copyright (C) 2026 RUSSELL PHILIP SMITHSON applies to this distribution,
+  the B08 Warrant-Gated Multi-Agent Swarm Orchestrator reference
+  implementation, and the repository integration/hardening layer
+  (`neural_research_kits/`, `tests/test_neural_kits.py`,
+  `.github/workflows/ci.yml`, `CHANGELOG.md`, `README_RELEASE.md`,
+  `COPYRIGHT`, `NOTICE`, and `LICENSE`).
+- Locked upstream evidence (`SHA256SUMS.txt`, original `README.md`,
+  `upgrades/neural_research_kits/`, and `SHA256SUMS_NEURAL_UPGRADE.txt`)
+  is preserved unmodified for deterministic provenance.

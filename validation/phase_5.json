@@ -1,0 +1,57 @@
+{
+  "bound_cards": {
+    "anchors": 5,
+    "finished_future": 24,
+    "prompt_vault": 100,
+    "total": 124
+  },
+  "canonical_stages": [
+    "S10_HANDOFF",
+    "S9_HARDEN"
+  ],
+  "criterion": "Auxiliary phase from v2.0 phase crosswalk (no G00 original gate criterion): summary/production-hold phase; PRODUCTION HOLD remains.",
+  "evidence_files": [
+    "qualification/b08_core.json",
+    "validation/phase_5_report.md",
+    "validation/replay.json",
+    "preflight/report.json"
+  ],
+  "gate": "Phase 5",
+  "gate5_criterion": "Auxiliary phase from v2.0 phase crosswalk (no G00 original gate criterion): summary/production-hold phase; PRODUCTION HOLD remains.",
+  "original_gate_present": false,
+  "pass": false,
+  "phase": 5,
+  "phase5_criterion": "Auxiliary phase from v2.0 phase crosswalk (no G00 original gate criterion): summary/production-hold phase; PRODUCTION HOLD remains.",
+  "phase5_pass": false,
+  "phase5_reason": "Auxiliary phase from v2.0 phase crosswalk (no G00 original gate criterion): summary/production-hold phase; PRODUCTION HOLD remains.",
+  "phase5_status": "OPEN",
+  "phase_label": "Phase 5: Integration with Helios / `AFTERMARKvault` Agentic Workbench",
+  "probe": {
+    "metrics": {
+      "byzantine_contained": true,
+      "crash_simulations": 500,
+      "deadlock_resolved_epoch": 2,
+      "elapsed_s": 0.018317799986107275,
+      "lost_updates": 0,
+      "messages_processed": 70000,
+      "msg_per_sec": 3821419.6056889985,
+      "topologies_consensus": 1,
+      "topologies_flagged": 42
+    },
+    "name": "b08_core",
+    "notes": "Swarm router disjoint keys, topology validation, atomic records, deadlock and Byzantine checks.",
+    "ok": true,
+    "target_misses": [
+      "sustained >1e6 messages/sec across 14 CPU threads NOT met (Python reference measured above)",
+      "no genuine multi-writer process crash/OS crash injection; atomicity simulated at record level"
+    ]
+  },
+  "production_hold": true,
+  "reason": "Auxiliary phase from v2.0 phase crosswalk (no G00 original gate criterion): summary/production-hold phase; PRODUCTION HOLD remains.",
+  "rg_gates": [
+    "RG7",
+    "RG8"
+  ],
+  "short_title": "Integration with Helios / `AFTERMARKvault` Agentic Workbench",
+  "status": "OPEN"
+}

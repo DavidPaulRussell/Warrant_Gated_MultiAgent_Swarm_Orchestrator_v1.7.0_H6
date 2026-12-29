@@ -1,0 +1,8 @@
+In C:\Users\russe\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\repoagent_pydeps.pth: E:\Users\russe\Desktop\Repo Agents Cache (CSA-PK 2.0)\pydeps does not exist; skipping sys.path append
+[B08] preflight PASS required 17/17 informational_failed=['c11_compiler_available', 'tex_toolchain_available', 'verilator_iverilog_available', 'tpm_or_hsm_available', 'linux_target_available', 'cuda_gpu_available']
+  info c11_compiler_available: {'gcc': None, 'clang': None, 'cl': None, 'g++': None, 'clang++': None, 'csc': None, 'dotnet': 'C:\\Program Files\\dotnet\\dotnet.EXE', 'node': 'C:\\Users\\russe\\AppData\\Local\\Programs\\nodejs\\node.EXE', 'lualatex': None, 'pdflatex': None, 'verilator': None, 'iverilog': None}
+  info tex_toolchain_available: lualatex=None pdflatex=None
+  info verilator_iverilog_available: verilator=None iverilog=None
+  info tpm_or_hsm_available: no TPM/HSM device or stack available
+  info linux_target_available: os=Windows
+  info cuda_gpu_available: target envelope zero CUDA GPU

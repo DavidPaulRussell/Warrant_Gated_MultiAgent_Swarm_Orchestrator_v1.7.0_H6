@@ -1,0 +1,5 @@
+In C:\Users\russe\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\repoagent_pydeps.pth: E:\Users\russe\Desktop\Repo Agents Cache (CSA-PK 2.0)\pydeps does not exist; skipping sys.path append
+[B08] probe ok=True phases=6 digest=33a651def1a14aa74ac5eb09b36f4ca2a53d4baa35c495a764302f042298e538
+[B08] metrics={"byzantine_contained": true, "crash_simulations": 500, "deadlock_resolved_epoch": 2, "elapsed_s": 0.018317799986107275, "lost_updates": 0, "messages_processed": 70000, "msg_per_sec": 3821419.6056889985, "topologies_consensus": 1, "topologies_flagged": 42}
+[B08] target_miss_1=sustained >1e6 messages/sec across 14 CPU threads NOT met (Python reference measured above)
+[B08] target_miss_2=no genuine multi-writer process crash/OS crash injection; atomicity simulated at record level

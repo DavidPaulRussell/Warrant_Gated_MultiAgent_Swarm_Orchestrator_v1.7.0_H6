@@ -1,0 +1,42 @@
+{
+  "schema": "neural-upgrade-performance/v1",
+  "build": "B08_Warrant_Gated_MultiAgent_Swarm_Orchestrator",
+  "workload_source": "build_fixture_affine_records",
+  "vectors": 20,
+  "fixture_parity_vectors": 20,
+  "evaluations_per_trial": 30000,
+  "trials": 3,
+  "affine_law_terms": 6,
+  "baseline_kind": "generic Python per-call term loop (core.py AffineLaw.evaluate equivalent)",
+  "upgraded_kind": "straight-line specialized Python evaluator with memo cache",
+  "bit_exact_parity": true,
+  "compiled_source_lines": 8,
+  "memo_cache_max_entries_used": 20,
+  "baseline_seconds_median": 0.042528,
+  "compiled_seconds_median": 0.017574,
+  "cached_seconds_median": 0.004271,
+  "baseline_qps": 705420.9,
+  "compiled_qps": 1707047.8,
+  "cached_qps": 7024116.2,
+  "speedup_compiled_vs_baseline": 2.42,
+  "speedup_cached_vs_baseline": 9.957,
+  "baseline_runs_seconds": [
+    0.036075,
+    0.047633,
+    0.042528
+  ],
+  "compiled_runs_seconds": [
+    0.017555,
+    0.017574,
+    0.017845
+  ],
+  "cached_runs_seconds": [
+    0.004271,
+    0.004257,
+    0.004285
+  ],
+  "python_version": "3.15.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "kit_application_node_wall_ms": 1078.72,
+  "node_version": "v26.13.1"
+}

@@ -1,0 +1,26 @@
+NOTICE
+======
+
+B08_Warrant_Gated_MultiAgent_Swarm_Orchestrator (MPW-UMF-8S-008)
+Version: 1.7.0 (v1.7.0-neural-kits-hardened / H6)
+Copyright (C) 2026 RUSSELL PHILIP SMITHSON
+
+This software is licensed under the GNU General Public License, Version 3.0
+(GPL-3.0). See the accompanying LICENSE file for the complete license text and
+the COPYRIGHT file for ownership and scope terms.
+
+Provenance & Third-Party Notices:
+1. Original Locked Build Evidence:
+   The original B08 Python reference implementation (`B08-refimpl-python-1.0.0`),
+   original `README.md`, and `SHA256SUMS.txt` (87 entries, timing-stripped
+   replay digest `33a651def1a14aa74ac5eb09b36f4ca2a53d4baa35c495a764302f042298e538`)
+   are preserved byte-for-byte without modification. Gate labels and
+   PRODUCTION HOLD status remain unchanged.
+
+2. Vendored Neural Research Kits Sidecar:
+   The canonical sidecar payload under `upgrades/neural_research_kits/`
+   (12/12 kits PASS; stable application digest
+   `587eb290a586b338fc17ba7ff556066f3074f17f265c24454f8ed36f5306f0ec`) is
+   preserved unmodified and verified via `SHA256SUMS_NEURAL_UPGRADE.txt` and
+   `upgrades/neural_research_kits/vendor_manifest.json`. See
+   `neural_research_kits/PROVENANCE.md` for source kit references.

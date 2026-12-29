@@ -1,0 +1,61 @@
+{
+  "bound_cards": {
+    "anchors": 16,
+    "finished_future": 48,
+    "prompt_vault": 108,
+    "total": 156
+  },
+  "canonical_stages": [
+    "S1_SCOPE",
+    "S2_SOURCE",
+    "S3_BOUNDARY",
+    "S4_PREP"
+  ],
+  "criterion": "Sustained throughput $> 10^6$ `MacfDistill16` messages/sec across 14 CPU threads with zero lock contention on disjoint $K(a,f)$ keys.",
+  "evidence_files": [
+    "qualification/b08_core.json",
+    "validation/phase_0_report.md",
+    "validation/replay.json",
+    "preflight/report.json"
+  ],
+  "gate": "Phase 0",
+  "gate0_criterion": "Sustained throughput $> 10^6$ `MacfDistill16` messages/sec across 14 CPU threads with zero lock contention on disjoint $K(a,f)$ keys.",
+  "original_gate_present": true,
+  "pass": false,
+  "phase": 0,
+  "phase0_criterion": "Sustained throughput $> 10^6$ `MacfDistill16` messages/sec across 14 CPU threads with zero lock contention on disjoint $K(a,f)$ keys.",
+  "phase0_pass": false,
+  "phase0_reason": "PARTIAL: Python reference probe functional checks passed (ok=True) on synthetic fixtures and local evidence is recorded in qualification/b08_core.json, but the full original criterion is not met. Blocking/partial gaps: sustained >1e6 messages/sec across 14 CPU threads NOT met (Python reference measured above); no genuine multi-writer process crash/OS crash injection; atomicity simulated at record level",
+  "phase0_status": "PARTIAL",
+  "phase_label": "Phase 0: `MACF` 16-Byte Binary Message Bus & Blackboard Schema",
+  "probe": {
+    "metrics": {
+      "byzantine_contained": true,
+      "crash_simulations": 500,
+      "deadlock_resolved_epoch": 2,
+      "elapsed_s": 0.018317799986107275,
+      "lost_updates": 0,
+      "messages_processed": 70000,
+      "msg_per_sec": 3821419.6056889985,
+      "topologies_consensus": 1,
+      "topologies_flagged": 42
+    },
+    "name": "b08_core",
+    "notes": "Swarm router disjoint keys, topology validation, atomic records, deadlock and Byzantine checks.",
+    "ok": true,
+    "target_misses": [
+      "sustained >1e6 messages/sec across 14 CPU threads NOT met (Python reference measured above)",
+      "no genuine multi-writer process crash/OS crash injection; atomicity simulated at record level"
+    ]
+  },
+  "production_hold": true,
+  "reason": "PARTIAL: Python reference probe functional checks passed (ok=True) on synthetic fixtures and local evidence is recorded in qualification/b08_core.json, but the full original criterion is not met. Blocking/partial gaps: sustained >1e6 messages/sec across 14 CPU threads NOT met (Python reference measured above); no genuine multi-writer process crash/OS crash injection; atomicity simulated at record level",
+  "rg_gates": [
+    "RG0",
+    "RG1",
+    "RG2",
+    "RG3"
+  ],
+  "short_title": "`MACF` 16-Byte Binary Message Bus & Blackboard Schema",
+  "status": "PARTIAL"
+}

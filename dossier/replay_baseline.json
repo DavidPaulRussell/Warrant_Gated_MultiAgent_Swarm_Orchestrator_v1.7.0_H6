@@ -1,0 +1,83 @@
+{
+  "build": "B08",
+  "digest": "33a651def1a14aa74ac5eb09b36f4ca2a53d4baa35c495a764302f042298e538",
+  "phase_statuses": [
+    {
+      "bound_cards": 156,
+      "criterion": "Sustained throughput $> 10^6$ `MacfDistill16` messages/sec across 14 CPU threads with zero lock contention on disjoint $K(a,f)$ keys.",
+      "pass": false,
+      "phase": 0,
+      "status": "PARTIAL"
+    },
+    {
+      "bound_cards": 230,
+      "criterion": "Swarm reaches deterministic consensus in bounded ticks across 100 randomized topologies; disconnected or oscillating coupling graphs are flagged before execution.",
+      "pass": true,
+      "phase": 1,
+      "status": "PASS"
+    },
+    {
+      "bound_cards": 311,
+      "criterion": "100% atomic recovery across 500 simulated multi-writer crashes; zero silent lost updates.",
+      "pass": false,
+      "phase": 2,
+      "status": "PARTIAL"
+    },
+    {
+      "bound_cards": 134,
+      "criterion": "Injected circular-argument deadlocks resolve cleanly via Axiom Inversion or `K_human` escalation within $\\le 3$ epochs.",
+      "pass": true,
+      "phase": 3,
+      "status": "PASS"
+    },
+    {
+      "bound_cards": 174,
+      "criterion": "100% Byzantine containment; unaffected honest agents complete their tasks with identical final `RCP1` roots.",
+      "pass": false,
+      "phase": 4,
+      "status": "PARTIAL"
+    },
+    {
+      "bound_cards": 124,
+      "criterion": "Auxiliary phase from v2.0 phase crosswalk (no G00 original gate criterion): summary/production-hold phase; PRODUCTION HOLD remains.",
+      "pass": false,
+      "phase": 5,
+      "status": "OPEN"
+    }
+  ],
+  "source_bundle": {
+    "_framework/core.py": "354a6dedf5c87d52afc85228676600498b362ae2625bcfca3cb560577795431d",
+    "_framework/engine.py": "8a46b571206c514cc1b1bb881dbdb9d7d6af73ca4d56ece45d04bf5812efcf9f",
+    "_framework/probes_b03_15.py": "a63c47fc1e9dbb2b320e3811a682005f6a737163c13922977c4595ccf41d658f",
+    "_framework/probes_b16_29.py": "03db29855330d097dbb4e6bcbc32b25b6731440697eebe3315804b4b49abfcf4",
+    "_framework/probes_b30_41_mega.py": "cc20e4b02615444ba3976f88e1fcb3bd1b57e61b5a14d6c4711c8b5da2757d2c",
+    "_framework/profiles.py": "2ac78244420ef83ed675c6ea921b1b8df52e09e065845d9b69aa0a8d6ee79434",
+    "config.json": "6ae0a5e5c9dfaf088677133dd3d2049ec09629f5abad9c01c662dc7230c9064e",
+    "contract/boundary.schema.json": "a79d4f6041a961eaef5b574c93ab9116003f2d766a9a775d4854affccb37c3b5",
+    "contract/errors.json": "b3f212329dc7af12bb4ab536343474618369b9932958f1e40c67e6520eec3839",
+    "fixtures/expected.jsonl": "a0fcda2dc1df9d514c37a0e52053721ea772739700d70b6084f599b717ddad00",
+    "src/preflight_b08.py": "0b5f38f825145aab58cc676ab45d2db41cdf0547e03ea7b9818e9b4e69a948e2",
+    "src/replay_b08.py": "632493a9d9c2285d014b0eb8cff2196e8d9295b17e84a376ba562a35f74490a8",
+    "src/run_b08.py": "17d055d94d7bd85bc3f233804cc9b92be55a0b7c7ccfff9fd16b37a91e338dbb",
+    "src/write_reports_b08.py": "a88bd557cbd533232743dbd0cccad2342702f04a51ac4082bd7f4d8245f60011",
+    "tests/test_b08.py": "7708afdae5977ce4a603afcd4f79b52e91cf1c4c02accfd9b8f4eed562b50fcd"
+  },
+  "spec_sha256": "2de0f5bc8f9acef8d5c13ec828e064986fc035022ed53be8126c8bcb374550c2",
+  "stripped_probe": {
+    "metrics": {
+      "byzantine_contained": true,
+      "crash_simulations": 500,
+      "deadlock_resolved_epoch": 2,
+      "lost_updates": 0,
+      "messages_processed": 70000,
+      "topologies_consensus": 1,
+      "topologies_flagged": 42
+    },
+    "notes": "Swarm router disjoint keys, topology validation, atomic records, deadlock and Byzantine checks.",
+    "ok": true,
+    "target_misses": [
+      "sustained >1e6 messages/sec across 14 CPU threads NOT met (Python reference measured above)",
+      "no genuine multi-writer process crash/OS crash injection; atomicity simulated at record level"
+    ]
+  }
+}

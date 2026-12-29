@@ -1,0 +1,83 @@
+{
+  "build": "B08",
+  "determinism": {
+    "digest_version": 1,
+    "timing_keys_stripped": true,
+    "unstable_exact_keys": [
+      "cpu_ratio_short",
+      "ipc_p50_us",
+      "measured_python_peak_bytes",
+      "pdf_bytes",
+      "queries_per_sec_measured",
+      "round_trips_per_sec",
+      "rpcs_per_sec",
+      "token_benchmark_s",
+      "tracemalloc_peak_bytes",
+      "voice_cpu_ratio_short",
+      "xlsx_bytes"
+    ],
+    "unstable_rule": "tokens ms/us/ns/seconds/sec/elapsed/wall/qps/throughput/median/p50/p95/mean/duration, suffixes _ms/_us/_ns/_s/_seconds/_sec, substrings queries_per_sec/round_trips_per_sec/cpu_ratio/certificate_verify/pane_update/traversal_us/voice_short_render/elapsed"
+  },
+  "doc_id": "MPW-UMF-8S-008",
+  "execution_id": "B08-refimpl-python-1.0.0",
+  "is_mega": false,
+  "mode": "python-reference-on-synthetic-fixtures",
+  "phases": [
+    {
+      "bound_cards": 156,
+      "original_gate_present": true,
+      "pass": false,
+      "phase": 0,
+      "status": "PARTIAL"
+    },
+    {
+      "bound_cards": 230,
+      "original_gate_present": true,
+      "pass": true,
+      "phase": 1,
+      "status": "PASS"
+    },
+    {
+      "bound_cards": 311,
+      "original_gate_present": true,
+      "pass": false,
+      "phase": 2,
+      "status": "PARTIAL"
+    },
+    {
+      "bound_cards": 134,
+      "original_gate_present": true,
+      "pass": true,
+      "phase": 3,
+      "status": "PASS"
+    },
+    {
+      "bound_cards": 174,
+      "original_gate_present": true,
+      "pass": false,
+      "phase": 4,
+      "status": "PARTIAL"
+    },
+    {
+      "bound_cards": 124,
+      "original_gate_present": false,
+      "pass": false,
+      "phase": 5,
+      "status": "OPEN"
+    }
+  ],
+  "probe": "b08_core",
+  "production_hold": true,
+  "production_hold_gates": {
+    "all_gates_green": false,
+    "lift_requires": "explicit operator approve after all G00/SQG gates and external audit pass (not performed)"
+  },
+  "seed": 329041,
+  "spec": {
+    "bytes": 10476,
+    "filename": "08_Warrant_Gated_MultiAgent_Swarm_Orchestrator_Master_Prompt_Workflow.md",
+    "sha256": "2de0f5bc8f9acef8d5c13ec828e064986fc035022ed53be8126c8bcb374550c2",
+    "source_rel": "01_Modular_Master_Prompts_001_041/08_Warrant_Gated_MultiAgent_Swarm_Orchestrator_Master_Prompt_Workflow.md"
+  },
+  "title": "Warrant_Gated_MultiAgent_Swarm_Orchestrator"
+}

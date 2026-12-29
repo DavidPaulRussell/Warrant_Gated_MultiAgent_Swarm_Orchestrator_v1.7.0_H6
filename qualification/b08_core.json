@@ -1,0 +1,21 @@
+{
+  "build": "B08",
+  "metrics": {
+    "byzantine_contained": true,
+    "crash_simulations": 500,
+    "deadlock_resolved_epoch": 2,
+    "elapsed_s": 0.018317799986107275,
+    "lost_updates": 0,
+    "messages_processed": 70000,
+    "msg_per_sec": 3821419.6056889985,
+    "topologies_consensus": 1,
+    "topologies_flagged": 42
+  },
+  "notes": "Swarm router disjoint keys, topology validation, atomic records, deadlock and Byzantine checks.",
+  "ok": true,
+  "probe": "b08_core",
+  "target_misses": [
+    "sustained >1e6 messages/sec across 14 CPU threads NOT met (Python reference measured above)",
+    "no genuine multi-writer process crash/OS crash injection; atomicity simulated at record level"
+  ]
+}

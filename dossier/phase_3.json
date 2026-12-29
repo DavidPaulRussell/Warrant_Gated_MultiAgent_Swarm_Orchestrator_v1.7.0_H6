@@ -1,0 +1,55 @@
+{
+  "bound_cards": {
+    "anchors": 5,
+    "finished_future": 12,
+    "prompt_vault": 122,
+    "total": 134
+  },
+  "canonical_stages": [
+    "S7_INTEGRATE"
+  ],
+  "criterion": "Injected circular-argument deadlocks resolve cleanly via Axiom Inversion or `K_human` escalation within $\\le 3$ epochs.",
+  "evidence_files": [
+    "qualification/b08_core.json",
+    "validation/phase_3_report.md",
+    "validation/replay.json",
+    "preflight/report.json"
+  ],
+  "gate": "Phase 3",
+  "gate3_criterion": "Injected circular-argument deadlocks resolve cleanly via Axiom Inversion or `K_human` escalation within $\\le 3$ epochs.",
+  "original_gate_present": true,
+  "pass": true,
+  "phase": 3,
+  "phase3_criterion": "Injected circular-argument deadlocks resolve cleanly via Axiom Inversion or `K_human` escalation within $\\le 3$ epochs.",
+  "phase3_pass": true,
+  "phase3_reason": "PASS in Python reference scope on synthetic fixtures: all probe functional checks passed (probe ok=True) and local predicates of this gate were directly exercised in qualification/b08_core.json. Native/third-party/real-data scope limits remain documented in limitations.md.",
+  "phase3_status": "PASS",
+  "phase_label": "Phase 3: Level 9 Stillness Detection & Level 11 Axiom Inversion",
+  "probe": {
+    "metrics": {
+      "byzantine_contained": true,
+      "crash_simulations": 500,
+      "deadlock_resolved_epoch": 2,
+      "elapsed_s": 0.018317799986107275,
+      "lost_updates": 0,
+      "messages_processed": 70000,
+      "msg_per_sec": 3821419.6056889985,
+      "topologies_consensus": 1,
+      "topologies_flagged": 42
+    },
+    "name": "b08_core",
+    "notes": "Swarm router disjoint keys, topology validation, atomic records, deadlock and Byzantine checks.",
+    "ok": true,
+    "target_misses": [
+      "sustained >1e6 messages/sec across 14 CPU threads NOT met (Python reference measured above)",
+      "no genuine multi-writer process crash/OS crash injection; atomicity simulated at record level"
+    ]
+  },
+  "production_hold": true,
+  "reason": "PASS in Python reference scope on synthetic fixtures: all probe functional checks passed (probe ok=True) and local predicates of this gate were directly exercised in qualification/b08_core.json. Native/third-party/real-data scope limits remain documented in limitations.md.",
+  "rg_gates": [
+    "RG5"
+  ],
+  "short_title": "Level 9 Stillness Detection & Level 11 Axiom Inversion",
+  "status": "PASS"
+}

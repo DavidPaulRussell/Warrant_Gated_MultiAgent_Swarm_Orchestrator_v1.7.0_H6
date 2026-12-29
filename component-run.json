@@ -1,0 +1,71 @@
+{
+  "artifact_count": 43,
+  "build": "B08",
+  "digest": "33a651def1a14aa74ac5eb09b36f4ca2a53d4baa35c495a764302f042298e538",
+  "metrics": {
+    "byzantine_contained": true,
+    "crash_simulations": 500,
+    "deadlock_resolved_epoch": 2,
+    "elapsed_s": 0.018317799986107275,
+    "lost_updates": 0,
+    "messages_processed": 70000,
+    "msg_per_sec": 3821419.6056889985,
+    "topologies_consensus": 1,
+    "topologies_flagged": 42
+  },
+  "mode": "python-reference",
+  "notes": "Swarm router disjoint keys, topology validation, atomic records, deadlock and Byzantine checks.",
+  "phases": [
+    {
+      "pass": false,
+      "phase": 0,
+      "short_title": "`MACF` 16-Byte Binary Message Bus & Blackboard Schema",
+      "status": "PARTIAL"
+    },
+    {
+      "pass": true,
+      "phase": 1,
+      "short_title": "8S Kuramoto / Ising Consensus Coordinator (Theorems G & H)",
+      "status": "PASS"
+    },
+    {
+      "pass": false,
+      "phase": 2,
+      "short_title": "Field-Local `WNT1` Transaction Coordinator & `QExactPersist`",
+      "status": "PARTIAL"
+    },
+    {
+      "pass": true,
+      "phase": 3,
+      "short_title": "Level 9 Stillness Detection & Level 11 Axiom Inversion",
+      "status": "PASS"
+    },
+    {
+      "pass": false,
+      "phase": 4,
+      "short_title": "`L5 PDAP` Swarm Assay & Byzantine Fault-Injection Suite",
+      "status": "PARTIAL"
+    },
+    {
+      "pass": false,
+      "phase": 5,
+      "short_title": "Integration with Helios / `AFTERMARKvault` Agentic Workbench",
+      "status": "OPEN"
+    }
+  ],
+  "preflight": "PASS",
+  "probe": "b08_core",
+  "probe_ok": true,
+  "production_hold": true,
+  "replay": "PASS",
+  "target_misses": [
+    "sustained >1e6 messages/sec across 14 CPU threads NOT met (Python reference measured above)",
+    "no genuine multi-writer process crash/OS crash injection; atomicity simulated at record level"
+  ],
+  "tests": {
+    "failed": 0,
+    "log": "logs/pytest.log",
+    "passed": 10,
+    "status": "PASS"
+  }
+}

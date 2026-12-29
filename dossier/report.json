@@ -1,0 +1,188 @@
+{
+  "build": "B08",
+  "checks": [
+    {
+      "detail": "build=B08 spec=08_Warrant_Gated_MultiAgent_Swarm_Orchestrator_Master_Prompt_Workflow.md",
+      "name": "config_build_id",
+      "ok": true,
+      "required": true
+    },
+    {
+      "detail": "3.15.2",
+      "name": "python_version",
+      "ok": true,
+      "required": true
+    },
+    {
+      "detail": "production_hold=true",
+      "name": "production_hold_set",
+      "ok": true,
+      "required": true
+    },
+    {
+      "detail": "01_Modular_Master_Prompts_001_041/08_Warrant_Gated_MultiAgent_Swarm_Orchestrator_Master_Prompt_Workflow.md sha=2de0f5bc8f9acef8",
+      "name": "spec_source_hash_matches_manifest",
+      "ok": true,
+      "required": true
+    },
+    {
+      "detail": "wire_sizes={'HEADER': 16, 'PRP1': 80, 'RCP1': 96, 'WNT1': 96}",
+      "name": "contract_boundary_and_errors",
+      "ok": true,
+      "required": true
+    },
+    {
+      "detail": "count=20",
+      "name": "fixtures_20_recomputed",
+      "ok": true,
+      "required": true
+    },
+    {
+      "detail": "sources=31 paired_locations=27/27",
+      "name": "registry_sources_and_locator_policy",
+      "ok": true,
+      "required": true
+    },
+    {
+      "detail": "probe=b08_core ok=True target_misses=2",
+      "name": "probe_functional_ok",
+      "ok": true,
+      "required": true
+    },
+    {
+      "detail": "phases=6 missing=[] mismatch=[]",
+      "name": "phase_validation_and_reports",
+      "ok": true,
+      "required": true
+    },
+    {
+      "detail": "PASS statuses are subset of evaluated probe scope; see limitations",
+      "name": "honest_pass_labeling",
+      "ok": true,
+      "required": true
+    },
+    {
+      "detail": "digest=33a651def1a14aa74ac5eb09b36f4ca2a53d4baa35c495a764302f042298e538 runs=3",
+      "name": "replay_three_cold_runs_identical",
+      "ok": true,
+      "required": true
+    },
+    {
+      "detail": "passed=10 log=logs/pytest.log",
+      "name": "pytest_log_passed",
+      "ok": true,
+      "required": true
+    },
+    {
+      "detail": "missing=[]",
+      "name": "reports_present",
+      "ok": true,
+      "required": true
+    },
+    {
+      "detail": "expected_zero_claim_text_for_1129_cards",
+      "name": "task_evidence_zero_cards_claimed",
+      "ok": true,
+      "required": true
+    },
+    {
+      "detail": "files=32",
+      "name": "dossier_populated",
+      "ok": true,
+      "required": true
+    },
+    {
+      "detail": "component-run.json + build-receipt.json present",
+      "name": "component_run_and_receipt",
+      "ok": true,
+      "required": true
+    },
+    {
+      "detail": "artifacts_digest.json present",
+      "name": "artifacts_digest_present",
+      "ok": true,
+      "required": true
+    },
+    {
+      "detail": "{'gcc': None, 'clang': None, 'cl': None, 'g++': None, 'clang++': None, 'csc': None, 'dotnet': 'C:\\\\Program Files\\\\dotnet\\\\dotnet.EXE', 'node': 'C:\\\\Users\\\\russe\\\\AppData\\\\Local\\\\Programs\\\\nodejs\\\\node.EXE', 'lualatex': None, 'pdflatex': None, 'verilator': None, 'iverilog': None}",
+      "name": "c11_compiler_available",
+      "ok": false,
+      "required": false
+    },
+    {
+      "detail": "csc=None dotnet=C:\\Program Files\\dotnet\\dotnet.EXE",
+      "name": "csharp_compiler_available",
+      "ok": true,
+      "required": false
+    },
+    {
+      "detail": "node=C:\\Users\\russe\\AppData\\Local\\Programs\\nodejs\\node.EXE",
+      "name": "node_available",
+      "ok": true,
+      "required": false
+    },
+    {
+      "detail": "lualatex=None pdflatex=None",
+      "name": "tex_toolchain_available",
+      "ok": false,
+      "required": false
+    },
+    {
+      "detail": "verilator=None iverilog=None",
+      "name": "verilator_iverilog_available",
+      "ok": false,
+      "required": false
+    },
+    {
+      "detail": "no TPM/HSM device or stack available",
+      "name": "tpm_or_hsm_available",
+      "ok": false,
+      "required": false
+    },
+    {
+      "detail": "os=Windows",
+      "name": "linux_target_available",
+      "ok": false,
+      "required": false
+    },
+    {
+      "detail": "target envelope zero CUDA GPU",
+      "name": "cuda_gpu_available",
+      "ok": false,
+      "required": false
+    }
+  ],
+  "checks_total": 25,
+  "environment": {
+    "os": "Windows",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.15.2",
+    "tools": {
+      "cl": null,
+      "clang": null,
+      "clang++": null,
+      "csc": null,
+      "dotnet": "C:\\Program Files\\dotnet\\dotnet.EXE",
+      "g++": null,
+      "gcc": null,
+      "iverilog": null,
+      "lualatex": null,
+      "node": "C:\\Users\\russe\\AppData\\Local\\Programs\\nodejs\\node.EXE",
+      "pdflatex": null,
+      "verilator": null
+    }
+  },
+  "failed_required": [],
+  "informational_failed": [
+    "c11_compiler_available",
+    "tex_toolchain_available",
+    "verilator_iverilog_available",
+    "tpm_or_hsm_available",
+    "linux_target_available",
+    "cuda_gpu_available"
+  ],
+  "overall": "PASS",
+  "required_checks": 17,
+  "required_ok": 17,
+  "scope": "preflight validates local Python reference evidence and honest labeling; it does not certify native, Linux, hardware, or production readiness"
+}

@@ -1,0 +1,55 @@
+{
+  "bound_cards": {
+    "anchors": 13,
+    "finished_future": 12,
+    "prompt_vault": 299,
+    "total": 311
+  },
+  "canonical_stages": [
+    "S6_BUILD"
+  ],
+  "criterion": "100% atomic recovery across 500 simulated multi-writer crashes; zero silent lost updates.",
+  "evidence_files": [
+    "qualification/b08_core.json",
+    "validation/phase_2_report.md",
+    "validation/replay.json",
+    "preflight/report.json"
+  ],
+  "gate": "Phase 2",
+  "gate2_criterion": "100% atomic recovery across 500 simulated multi-writer crashes; zero silent lost updates.",
+  "original_gate_present": true,
+  "pass": false,
+  "phase": 2,
+  "phase2_criterion": "100% atomic recovery across 500 simulated multi-writer crashes; zero silent lost updates.",
+  "phase2_pass": false,
+  "phase2_reason": "PARTIAL: Python reference probe functional checks passed (ok=True) on synthetic fixtures and local evidence is recorded in qualification/b08_core.json, but the full original criterion is not met. Blocking/partial gaps: sustained >1e6 messages/sec across 14 CPU threads NOT met (Python reference measured above); no genuine multi-writer process crash/OS crash injection; atomicity simulated at record level",
+  "phase2_status": "PARTIAL",
+  "phase_label": "Phase 2: Field-Local `WNT1` Transaction Coordinator & `QExactPersist`",
+  "probe": {
+    "metrics": {
+      "byzantine_contained": true,
+      "crash_simulations": 500,
+      "deadlock_resolved_epoch": 2,
+      "elapsed_s": 0.018317799986107275,
+      "lost_updates": 0,
+      "messages_processed": 70000,
+      "msg_per_sec": 3821419.6056889985,
+      "topologies_consensus": 1,
+      "topologies_flagged": 42
+    },
+    "name": "b08_core",
+    "notes": "Swarm router disjoint keys, topology validation, atomic records, deadlock and Byzantine checks.",
+    "ok": true,
+    "target_misses": [
+      "sustained >1e6 messages/sec across 14 CPU threads NOT met (Python reference measured above)",
+      "no genuine multi-writer process crash/OS crash injection; atomicity simulated at record level"
+    ]
+  },
+  "production_hold": true,
+  "reason": "PARTIAL: Python reference probe functional checks passed (ok=True) on synthetic fixtures and local evidence is recorded in qualification/b08_core.json, but the full original criterion is not met. Blocking/partial gaps: sustained >1e6 messages/sec across 14 CPU threads NOT met (Python reference measured above); no genuine multi-writer process crash/OS crash injection; atomicity simulated at record level",
+  "rg_gates": [
+    "RG4"
+  ],
+  "short_title": "Field-Local `WNT1` Transaction Coordinator & `QExactPersist`",
+  "status": "PARTIAL"
+}
